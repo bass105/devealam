@@ -1,8 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* LIGHT MODE */
 :root {
   --button-outline: rgba(0,0,0, .10);
   --badge-outline: rgba(0,0,0, .05);
@@ -57,32 +58,23 @@
   --shadow-2xl: 0px 2px 0px 0px hsl(240 3% 12% / 0.00);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
-
-/* Fallback for older browsers */
+  --neon-cyan: 180 100% 50%;
+  --neon-pink: 320 100% 60%;
+  --neon-purple: 270 100% 65%;
+  --neon-blue: 210 100% 60%;
+  --neon-green: 150 100% 45%;
   --sidebar-primary-border: hsl(var(--sidebar-primary));
   --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --sidebar-accent-border: hsl(var(--sidebar-accent));
   --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --primary-border: hsl(var(--primary));
   --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --secondary-border: hsl(var(--secondary));
   --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --muted-border: hsl(var(--muted));
   --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --accent-border: hsl(var(--accent));
   --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
@@ -93,40 +85,45 @@
   --opaque-button-border-intensity: 9;
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
-  --background: 220 25% 6%;
-  --foreground: 220 10% 95%;
-  --border: 220 15% 18%;
-  --card: 220 22% 8%;
-  --card-foreground: 220 10% 95%;
-  --card-border: 220 18% 15%;
-  --sidebar: 220 24% 10%;
-  --sidebar-foreground: 220 10% 95%;
-  --sidebar-border: 220 18% 16%;
-  --sidebar-primary: 260 90% 65%;
+  --background: 230 25% 5%;
+  --foreground: 0 0% 95%;
+  --border: 230 20% 15%;
+  --card: 230 28% 7%;
+  --card-foreground: 0 0% 95%;
+  --card-border: 230 22% 12%;
+  --sidebar: 230 28% 8%;
+  --sidebar-foreground: 0 0% 95%;
+  --sidebar-border: 230 20% 14%;
+  --sidebar-primary: 270 100% 70%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 220 20% 16%;
-  --sidebar-accent-foreground: 220 10% 95%;
-  --sidebar-ring: 260 90% 65%;
-  --popover: 220 22% 12%;
-  --popover-foreground: 220 10% 95%;
-  --popover-border: 220 18% 18%;
-  --primary: 260 90% 65%;
+  --sidebar-accent: 230 25% 14%;
+  --sidebar-accent-foreground: 0 0% 95%;
+  --sidebar-ring: 270 100% 70%;
+  --popover: 230 28% 10%;
+  --popover-foreground: 0 0% 95%;
+  --popover-border: 230 20% 16%;
+  --primary: 270 100% 70%;
   --primary-foreground: 0 0% 100%;
-  --secondary: 190 90% 60%;
-  --secondary-foreground: 0 0% 100%;
-  --muted: 220 18% 16%;
-  --muted-foreground: 220 10% 70%;
-  --accent: 280 75% 70%;
+  --secondary: 180 100% 50%;
+  --secondary-foreground: 0 0% 5%;
+  --muted: 230 20% 14%;
+  --muted-foreground: 230 15% 60%;
+  --accent: 320 100% 65%;
   --accent-foreground: 0 0% 100%;
-  --destructive: 0 84% 60%;
+  --destructive: 0 90% 60%;
   --destructive-foreground: 0 0% 100%;
-  --input: 220 15% 25%;
-  --ring: 260 90% 65%;
-  --chart-1: 260 90% 70%;
-  --chart-2: 190 90% 65%;
-  --chart-3: 280 75% 70%;
-  --chart-4: 340 85% 65%;
-  --chart-5: 45 95% 65%;
+  --input: 230 20% 18%;
+  --ring: 270 100% 70%;
+  --chart-1: 270 100% 75%;
+  --chart-2: 180 100% 55%;
+  --chart-3: 320 100% 70%;
+  --chart-4: 45 100% 60%;
+  --chart-5: 150 100% 50%;
+  --neon-cyan: 180 100% 50%;
+  --neon-pink: 320 100% 65%;
+  --neon-purple: 270 100% 70%;
+  --neon-blue: 210 100% 65%;
+  --neon-green: 150 100% 50%;
   --shadow-2xs: 0px 2px 0px 0px hsl(240 3% 96% / 0.00);
   --shadow-xs: 0px 2px 0px 0px hsl(240 3% 96% / 0.00);
   --shadow-sm: 0px 2px 0px 0px hsl(240 3% 96% / 0.00), 0px 1px 2px -1px hsl(240 3% 96% / 0.00);
@@ -135,32 +132,18 @@
   --shadow-lg: 0px 2px 0px 0px hsl(240 3% 96% / 0.00), 0px 4px 6px -1px hsl(240 3% 96% / 0.00);
   --shadow-xl: 0px 2px 0px 0px hsl(240 3% 96% / 0.00), 0px 8px 10px -1px hsl(240 3% 96% / 0.00);
   --shadow-2xl: 0px 2px 0px 0px hsl(240 3% 96% / 0.00);
-
-/* Fallback for older browsers */
   --sidebar-primary-border: hsl(var(--sidebar-primary));
   --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --sidebar-accent-border: hsl(var(--sidebar-accent));
   --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --primary-border: hsl(var(--primary));
   --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --secondary-border: hsl(var(--secondary));
   --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --muted-border: hsl(var(--muted));
   --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --accent-border: hsl(var(--accent));
   --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
@@ -170,92 +153,81 @@
     @apply border-border;
   }
 
-  body {
-    @apply font-sans antialiased bg-background text-foreground;
-  }
-
   html {
     scroll-behavior: smooth;
   }
 
+  body {
+    @apply font-sans antialiased bg-background text-foreground dark;
+    background-image: 
+      radial-gradient(ellipse at 50% 0%, hsl(var(--primary) / 0.15) 0%, transparent 50%),
+      radial-gradient(ellipse at 0% 50%, hsl(var(--secondary) / 0.1) 0%, transparent 40%),
+      radial-gradient(ellipse at 100% 50%, hsl(var(--accent) / 0.1) 0%, transparent 40%);
+  }
+
   .bg-grid-pattern {
     background-image: 
-      linear-gradient(to right, hsl(var(--border)) 1px, transparent 1px),
-      linear-gradient(to bottom, hsl(var(--border)) 1px, transparent 1px);
+      linear-gradient(to right, hsl(var(--primary) / 0.1) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--primary) / 0.1) 1px, transparent 1px);
     background-size: 40px 40px;
+  }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.4);
+    color: hsl(var(--foreground));
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, hsl(var(--primary)), hsl(var(--accent)));
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, hsl(var(--primary)), hsl(var(--secondary)));
   }
 }
 
-/**
- * Using the elevate system.
- * Automatic contrast adjustment.
- *
- * <element className="hover-elevate" />
- * <element className="active-elevate-2" />
- *
- * // Using the tailwind utility when a data attribute is "on"
- * <element className="toggle-elevate data-[state=on]:toggle-elevated" />
- * // Or manually controlling the toggle state
- * <element className="toggle-elevate toggle-elevated" />
- *
- * Elevation systems have to handle many states.
- * - not-hovered, vs. hovered vs. active  (three mutually exclusive states)
- * - toggled or not
- * - focused or not (this is not handled with these utilities)
- *
- * Even without handling focused or not, this is six possible combinations that
- * need to be distinguished from eachother visually.
- */
 @layer utilities {
-
-  /* Hide ugly search cancel button in Chrome until we can style it properly */
   input[type="search"]::-webkit-search-cancel-button {
     @apply hidden;
   }
 
-  /* Placeholder styling for contentEditable div */
   [contenteditable][data-placeholder]:empty::before {
     content: attr(data-placeholder);
     color: hsl(var(--muted-foreground));
     pointer-events: none;
   }
 
-  /* .no-default-hover-elevate/no-default-active-elevate is an escape hatch so consumers of
-   * buttons/badges can remove the automatic brightness adjustment on interactions
-   * and program their own. */
   .no-default-hover-elevate {}
-
   .no-default-active-elevate {}
 
-
-  /**
-   * Toggleable backgrounds go behind the content. Hoverable/active goes on top.
-   * This way they can stack/compound. Both will overlap the parent's borders!
-   * So borders will be automatically adjusted both on toggle, and hover/active,
-   * and they will be compounded.
-   */
   .toggle-elevate::before,
   .toggle-elevate-2::before {
     content: "";
     pointer-events: none;
     position: absolute;
     inset: 0px;
-    /*border-radius: inherit;   match rounded corners */
     border-radius: inherit;
     z-index: -1;
-    /* sits behind content but above backdrop */
   }
 
   .toggle-elevate.toggle-elevated::before {
     background-color: var(--elevate-2);
   }
 
-  /* If there's a 1px border, adjust the inset so that it covers that parent's border */
   .border.toggle-elevate::before {
     inset: -1px;
   }
 
-  /* Does not work on elements with overflow:hidden! */
   .hover-elevate:not(.no-default-hover-elevate),
   .active-elevate:not(.no-default-active-elevate),
   .hover-elevate-2:not(.no-default-hover-elevate),
@@ -272,10 +244,8 @@
     pointer-events: none;
     position: absolute;
     inset: 0px;
-    /*border-radius: inherit;   match rounded corners */
     border-radius: inherit;
     z-index: 999;
-    /* sits in front of content */
   }
 
   .hover-elevate:hover:not(.no-default-hover-elevate)::after,
@@ -288,7 +258,6 @@
     background-color: var(--elevate-2);
   }
 
-  /* If there's a 1px border, adjust the inset so that it covers that parent's border */
   .border.hover-elevate:not(.no-hover-interaction-elevate)::after,
   .border.active-elevate:not(.no-active-interaction-elevate)::after,
   .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after,
@@ -311,7 +280,7 @@
 @keyframes slide-down {
   from {
     opacity: 0;
-    transform: translateY(-20px);
+    transform: translateY(-30px);
   }
   to {
     opacity: 1;
@@ -322,11 +291,33 @@
 @keyframes slide-up {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(30px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes slide-left {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-right {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
   }
 }
 
@@ -342,7 +333,7 @@
 @keyframes scale-in {
   from {
     opacity: 0;
-    transform: scale(0.9);
+    transform: scale(0.85);
   }
   to {
     opacity: 1;
@@ -352,10 +343,56 @@
 
 @keyframes glow-pulse {
   0%, 100% {
-    box-shadow: 0 0 20px rgba(167, 139, 250, 0.3);
+    box-shadow: 
+      0 0 20px hsl(var(--primary) / 0.4),
+      0 0 40px hsl(var(--primary) / 0.2),
+      0 0 60px hsl(var(--primary) / 0.1);
   }
   50% {
-    box-shadow: 0 0 40px rgba(167, 139, 250, 0.6);
+    box-shadow: 
+      0 0 30px hsl(var(--primary) / 0.6),
+      0 0 60px hsl(var(--primary) / 0.4),
+      0 0 90px hsl(var(--primary) / 0.2);
+  }
+}
+
+@keyframes neon-flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+    text-shadow: 
+      0 0 10px hsl(var(--primary)),
+      0 0 20px hsl(var(--primary)),
+      0 0 40px hsl(var(--primary)),
+      0 0 80px hsl(var(--primary));
+  }
+  20%, 24%, 55% {
+    opacity: 0.8;
+    text-shadow: none;
+  }
+}
+
+@keyframes led-blink {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 
+      0 0 5px currentColor,
+      0 0 10px currentColor,
+      0 0 20px currentColor;
+  }
+  50% {
+    opacity: 0.6;
+    box-shadow: 
+      0 0 2px currentColor,
+      0 0 5px currentColor;
+  }
+}
+
+@keyframes scan-line {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100vh);
   }
 }
 
@@ -373,16 +410,112 @@
     transform: translateY(0px);
   }
   50% {
-    transform: translateY(-10px);
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes float-rotate {
+  0%, 100% {
+    transform: translateY(0px) rotateY(0deg);
+  }
+  25% {
+    transform: translateY(-10px) rotateY(5deg);
+  }
+  50% {
+    transform: translateY(-15px) rotateY(0deg);
+  }
+  75% {
+    transform: translateY(-10px) rotateY(-5deg);
+  }
+}
+
+@keyframes cyber-glitch {
+  0% {
+    clip-path: inset(40% 0 61% 0);
+    transform: translate(-2px, 2px);
+  }
+  20% {
+    clip-path: inset(92% 0 1% 0);
+    transform: translate(2px, -2px);
+  }
+  40% {
+    clip-path: inset(43% 0 1% 0);
+    transform: translate(-2px, 2px);
+  }
+  60% {
+    clip-path: inset(25% 0 58% 0);
+    transform: translate(2px, -2px);
+  }
+  80% {
+    clip-path: inset(54% 0 7% 0);
+    transform: translate(-2px, 2px);
+  }
+  100% {
+    clip-path: inset(58% 0 43% 0);
+    transform: translate(0);
+  }
+}
+
+@keyframes border-flow {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+@keyframes rotate-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes data-stream {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
   }
 }
 
 .animate-slide-down {
-  animation: slide-down 0.6s ease-out forwards;
+  animation: slide-down 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 .animate-slide-up {
-  animation: slide-up 0.6s ease-out forwards;
+  animation: slide-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-left {
+  animation: slide-left 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-right {
+  animation: slide-right 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 .animate-fade-in {
@@ -390,46 +523,438 @@
 }
 
 .animate-scale-in {
-  animation: scale-in 0.5s ease-out forwards;
+  animation: scale-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 .animate-glow-pulse {
   animation: glow-pulse 2s ease-in-out infinite;
 }
 
+.animate-neon-flicker {
+  animation: neon-flicker 3s infinite;
+}
+
+.animate-led-blink {
+  animation: led-blink 1.5s ease-in-out infinite;
+}
+
 .animate-holographic {
   background: linear-gradient(
     90deg,
-    rgba(167, 139, 250, 0.1) 0%,
-    rgba(34, 211, 238, 0.3) 25%,
-    rgba(192, 132, 252, 0.3) 50%,
-    rgba(34, 211, 238, 0.3) 75%,
-    rgba(167, 139, 250, 0.1) 100%
+    hsl(var(--primary) / 0.2) 0%,
+    hsl(var(--secondary) / 0.4) 25%,
+    hsl(var(--accent) / 0.4) 50%,
+    hsl(var(--secondary) / 0.4) 75%,
+    hsl(var(--primary) / 0.2) 100%
   );
   background-size: 200% 100%;
   animation: holographic-shimmer 3s linear infinite;
 }
 
 .animate-float {
-  animation: float 3s ease-in-out infinite;
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-rotate {
+  animation: float-rotate 6s ease-in-out infinite;
+}
+
+.animate-border-flow {
+  background-size: 200% 200%;
+  animation: border-flow 3s ease infinite;
+}
+
+.animate-rotate-slow {
+  animation: rotate-slow 20s linear infinite;
 }
 
 .glass-effect {
-  background: rgba(10, 10, 26, 0.8);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(167, 139, 250, 0.2);
+  background: hsl(var(--background) / 0.7);
+  backdrop-filter: blur(20px);
+  border: 1px solid hsl(var(--primary) / 0.2);
+}
+
+.glass-effect-strong {
+  background: hsl(var(--background) / 0.85);
+  backdrop-filter: blur(30px) saturate(180%);
+  border: 1px solid hsl(var(--primary) / 0.3);
 }
 
 .neon-border {
-  border: 1px solid rgba(167, 139, 250, 0.5);
+  border: 1px solid hsl(var(--primary) / 0.5);
   box-shadow: 
-    0 0 10px rgba(167, 139, 250, 0.3),
-    inset 0 0 10px rgba(167, 139, 250, 0.1);
+    0 0 15px hsl(var(--primary) / 0.3),
+    0 0 30px hsl(var(--primary) / 0.15),
+    inset 0 0 15px hsl(var(--primary) / 0.1);
+}
+
+.neon-border-cyan {
+  border: 1px solid hsl(var(--secondary) / 0.6);
+  box-shadow: 
+    0 0 15px hsl(var(--secondary) / 0.4),
+    0 0 30px hsl(var(--secondary) / 0.2),
+    inset 0 0 15px hsl(var(--secondary) / 0.1);
+}
+
+.neon-border-pink {
+  border: 1px solid hsl(var(--accent) / 0.6);
+  box-shadow: 
+    0 0 15px hsl(var(--accent) / 0.4),
+    0 0 30px hsl(var(--accent) / 0.2),
+    inset 0 0 15px hsl(var(--accent) / 0.1);
+}
+
+.neon-text {
+  text-shadow: 
+    0 0 10px hsl(var(--primary)),
+    0 0 20px hsl(var(--primary)),
+    0 0 40px hsl(var(--primary) / 0.8);
+}
+
+.neon-text-cyan {
+  text-shadow: 
+    0 0 10px hsl(var(--secondary)),
+    0 0 20px hsl(var(--secondary)),
+    0 0 40px hsl(var(--secondary) / 0.8);
+}
+
+.neon-text-pink {
+  text-shadow: 
+    0 0 10px hsl(var(--accent)),
+    0 0 20px hsl(var(--accent)),
+    0 0 40px hsl(var(--accent) / 0.8);
 }
 
 .cyber-grid {
   background-image: 
-    linear-gradient(rgba(167, 139, 250, 0.1) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(167, 139, 250, 0.1) 1px, transparent 1px);
+    linear-gradient(hsl(var(--primary) / 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--primary) / 0.15) 1px, transparent 1px);
   background-size: 50px 50px;
+}
+
+.cyber-grid-dense {
+  background-image: 
+    linear-gradient(hsl(var(--primary) / 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--primary) / 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.led-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  animation: led-blink 1.5s ease-in-out infinite;
+}
+
+.led-dot-small {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  animation: led-blink 2s ease-in-out infinite;
+}
+
+.led-line {
+  height: 2px;
+  background: linear-gradient(90deg, 
+    transparent,
+    hsl(var(--primary)),
+    hsl(var(--secondary)),
+    hsl(var(--primary)),
+    transparent
+  );
+  animation: led-blink 2s ease-in-out infinite;
+}
+
+.led-corner {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+}
+
+.led-corner::before,
+.led-corner::after {
+  content: '';
+  position: absolute;
+  background: hsl(var(--primary));
+  animation: led-blink 1.5s ease-in-out infinite;
+}
+
+.led-corner.top-left::before {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+}
+
+.led-corner.top-left::after {
+  top: 0;
+  left: 0;
+  width: 2px;
+  height: 100%;
+}
+
+.led-corner.top-right::before {
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 2px;
+}
+
+.led-corner.top-right::after {
+  top: 0;
+  right: 0;
+  width: 2px;
+  height: 100%;
+}
+
+.led-corner.bottom-left::before {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+}
+
+.led-corner.bottom-left::after {
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  height: 100%;
+}
+
+.led-corner.bottom-right::before {
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 2px;
+}
+
+.led-corner.bottom-right::after {
+  bottom: 0;
+  right: 0;
+  width: 2px;
+  height: 100%;
+}
+
+.cyber-card {
+  position: relative;
+  background: linear-gradient(135deg, 
+    hsl(var(--card)) 0%,
+    hsl(var(--background)) 100%
+  );
+  border: 1px solid hsl(var(--primary) / 0.3);
+  overflow: hidden;
+}
+
+.cyber-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    hsl(var(--primary) / 0.1),
+    transparent
+  );
+  transition: left 0.6s ease;
+}
+
+.cyber-card:hover::before {
+  left: 100%;
+}
+
+.cyber-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid transparent;
+  background: linear-gradient(135deg, 
+    hsl(var(--primary) / 0.5) 0%,
+    transparent 50%,
+    hsl(var(--secondary) / 0.5) 100%
+  ) border-box;
+  mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  -webkit-mask-composite: xor;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.cyber-card:hover::after {
+  opacity: 1;
+}
+
+.holographic-card {
+  background: linear-gradient(
+    135deg,
+    hsl(var(--background) / 0.9) 0%,
+    hsl(var(--card) / 0.8) 50%,
+    hsl(var(--background) / 0.9) 100%
+  );
+  backdrop-filter: blur(10px);
+  border: 1px solid hsl(var(--primary) / 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.holographic-card::before {
+  content: '';
+  position: absolute;
+  inset: -50%;
+  background: conic-gradient(
+    from 0deg,
+    hsl(var(--primary) / 0.1),
+    hsl(var(--secondary) / 0.1),
+    hsl(var(--accent) / 0.1),
+    hsl(var(--primary) / 0.1)
+  );
+  animation: rotate-slow 10s linear infinite;
+}
+
+.holographic-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.scan-line {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, 
+    transparent,
+    hsl(var(--primary) / 0.5),
+    transparent
+  );
+  animation: scan-line 8s linear infinite;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.gradient-border {
+  position: relative;
+  background: hsl(var(--background));
+  border-radius: inherit;
+}
+
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(
+    135deg,
+    hsl(var(--primary)),
+    hsl(var(--secondary)),
+    hsl(var(--accent)),
+    hsl(var(--primary))
+  );
+  background-size: 300% 300%;
+  animation: border-flow 4s ease infinite;
+  border-radius: inherit;
+  z-index: -1;
+}
+
+.text-gradient-cyber {
+  background: linear-gradient(
+    135deg,
+    hsl(var(--primary)) 0%,
+    hsl(var(--secondary)) 50%,
+    hsl(var(--accent)) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-neon {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--primary)),
+    hsl(var(--accent)),
+    hsl(var(--secondary))
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-cyber-dark {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--background)) 0%,
+    hsl(230 30% 4%) 100%
+  );
+}
+
+.bg-cyber-gradient {
+  background: 
+    radial-gradient(ellipse at 20% 80%, hsl(var(--primary) / 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, hsl(var(--secondary) / 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, hsl(var(--accent) / 0.1) 0%, transparent 60%),
+    hsl(var(--background));
+}
+
+.pulse-ring {
+  position: relative;
+}
+
+.pulse-ring::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border: 2px solid hsl(var(--primary) / 0.5);
+  border-radius: inherit;
+  animation: pulse-ring 2s ease-out infinite;
+}
+
+.data-stream {
+  position: relative;
+  overflow: hidden;
+}
+
+.data-stream::before {
+  content: '01001010 11010100 00101101';
+  position: absolute;
+  top: 0;
+  left: 10%;
+  font-family: 'Orbitron', monospace;
+  font-size: 10px;
+  color: hsl(var(--primary) / 0.3);
+  animation: data-stream 8s linear infinite;
+  white-space: nowrap;
+}
+
+.hexagon-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='49' viewBox='0 0 28 49'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%23a855f7' fill-opacity='0.05'%3E%3Cpath d='M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5zM3 17.9v12.7l10.99 6.34 11-6.35V17.9l-11-6.34L3 17.9zM0 15l12.98-7.5V0h-2v6.35L0 12.69v2.3zm0 18.5L12.98 41v8h-2v-6.85L0 35.81v-2.3zM15 0v7.5L27.99 15H28v-2.31h-.01L17 6.35V0h-2zm0 49v-8l12.99-7.5H28v2.31h-.01L17 42.15V49h-2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.transition-cyber {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-lift {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), 
+              box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 
+    0 20px 40px hsl(var(--primary) / 0.2),
+    0 0 60px hsl(var(--primary) / 0.1);
+}
+
+.cursor-glow {
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+.cursor-glow:hover {
+  box-shadow: 
+    0 0 30px hsl(var(--primary) / 0.5),
+    0 0 60px hsl(var(--primary) / 0.3);
 }
