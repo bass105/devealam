@@ -2,7 +2,7 @@ import { Navigation } from "@/components/Navigation";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
 import { Gallery } from "@/components/Gallery";
-import { Organization } from "@/components/Organization";
+import { Organigram3D } from "@/components/three/Organigram3D";
 import { Programs } from "@/components/Programs";
 import { Footer } from "@/components/Footer";
 
@@ -13,7 +13,7 @@ export default function Home() {
       <Hero />
       <About />
       <Gallery />
-      <Organization />
+      <Organigram3D />
       <Programs />
       <Footer />
     </div>
